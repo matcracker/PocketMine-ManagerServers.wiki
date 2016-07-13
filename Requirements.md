@@ -6,4 +6,4 @@
 * **RAM**: 50 MB
 * **Java version**: 8
 
-**This don't include the PocketMine requirements**
+### **These don't include the PocketMine requirements**
