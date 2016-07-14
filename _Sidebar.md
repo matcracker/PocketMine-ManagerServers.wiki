@@ -1,6 +1,6 @@
 ### **Getting start**
 * [Install](https://github.com/matcracker/PocketMine-ManagerServers-Java/wiki/Install)
-* Start
+* [Start](https://github.com/matcracker/PocketMine-ManagerServers-Java/wiki/Start)
 * FAQ
 
 ### **Installation menu**
