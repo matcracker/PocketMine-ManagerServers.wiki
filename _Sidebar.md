@@ -9,7 +9,7 @@
 * [Install/Download PHP Binaries](https://github.com/matcracker/PocketMine-ManagerServers-Java/wiki/Download-and-install-PHP-Binaries)
 
 ### **Manager menu**
-* Open server
+* [Open server](https://github.com/matcracker/PocketMine-ManagerServers-Java/wiki/Open-server-and-folders)
 * Edit server performance/settings
 * Backup/Restore server
 * Restart server
