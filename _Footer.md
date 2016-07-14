@@ -1,1 +1,1 @@
-[Home](https://github.com/matcracker/PocketMine-ManagerServers-Java/wiki/Home) | [Installation](https://github.com/matcracker/PocketMine-ManagerServers-Java/wiki/Install) | [Start]](https://github.com/matcracker/PocketMine-ManagerServers-Java/wiki/Start) | FAQ
+[Home](https://github.com/matcracker/PocketMine-ManagerServers-Java/wiki/Home) | [Installation](https://github.com/matcracker/PocketMine-ManagerServers-Java/wiki/Install) | [Start](https://github.com/matcracker/PocketMine-ManagerServers-Java/wiki/Start) | FAQ
