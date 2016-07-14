@@ -1,4 +1,4 @@
-### **Getting start**
+## **Getting start**
 
 ### **Installation menu**
 * Newbie mode
