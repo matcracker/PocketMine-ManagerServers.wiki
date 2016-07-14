@@ -6,7 +6,7 @@
 ### **Installation menu**
 * [Newbie mode](https://github.com/matcracker/PocketMine-ManagerServers-Java/wiki/Newbie-Mode)
 * [Install/Download PocketMine-MP](https://github.com/matcracker/PocketMine-ManagerServers-Java/wiki/Download-and-install-PocketMine)
-* Install/Download PHP Binaries
+* [Install/Download PHP Binaries](https://github.com/matcracker/PocketMine-ManagerServers-Java/wiki/Download-and-install-PHP-Binaries)
 
 ### **Manager menu**
 * Open server
