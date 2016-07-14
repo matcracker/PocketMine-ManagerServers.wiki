@@ -1,4 +1,4 @@
-# **Downloading PocketMine-MP**
+# **Download PocketMine-MP**
 **If you haven't never install a PocketMine server, I suggest you to download and then install first a stable version (using an installer) and then upgrade or downgrade your server version**
 
 **Steps**
@@ -7,7 +7,7 @@
 2. Select the type of version to download **(Stable, Beta, Development or Soft)**.
 3. Select an **available version** of server.
 4. Wait the download.
-5. Now you can install [PocketMine](#Install-PocketMine-MP)!
+5. Now you can install [PocketMine](#install-pocketMine-mp)!
 
 # **Install PocketMine-MP**
 **Steps**
