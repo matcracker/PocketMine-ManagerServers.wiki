@@ -1,0 +1,23 @@
+### **Getting start**
+* **Installation menu**
+ * Newbie mode
+ * Install/Download PocketMine-MP
+ * Install/Download PHP Binaries
+* **Manager menu**
+ * Open server
+ * Edit server performance/settings
+ * Backup/Restore server
+ * Restart server
+ * Command sender
+* **Options menu**
+ * Language
+ * Change/delete servers
+ * Reset program
+ * Plugin manager
+* **Informations menu**
+* **Development mode/menu**
+ * Memory usage
+ * System information
+ * Commands mode
+ * Enabled processes
+ * Restart software
