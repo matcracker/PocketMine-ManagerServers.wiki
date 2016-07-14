@@ -7,3 +7,5 @@ If you are interested of one of this things, click below:
 * **[Story of PocketMine-ManagerServers](https://github.com/matcracker/PocketMine-ManagerServers-Java/wiki/Story-of-PocketMine-ManagerServers)**
 * **[Requirements](https://github.com/matcracker/PocketMine-ManagerServers-Java/wiki/Requirements)**
 * **[Installation of PM-MS](https://github.com/matcracker/PocketMine-ManagerServers-Java/wiki/Install)**
+
+Else watch the sidebar for features and using of software.
