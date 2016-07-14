@@ -1,4 +1,3 @@
-# **Install**
 The types of version of PM-MS are divided in **Stable** and **Alpha** versions.
 * **Stable**: It's a build with minor bugs and more stable.
 * **Alpha**: It's the last build with new fuctions added in future version.
