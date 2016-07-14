@@ -10,7 +10,7 @@
 
 ### **Manager menu**
 * [Open server](https://github.com/matcracker/PocketMine-ManagerServers-Java/wiki/Open-server-and-folders)
-* Edit server performance/settings
+* [Edit server performance/settings](https://github.com/matcracker/PocketMine-ManagerServers-Java/wiki/Server-editor)
 * Backup/Restore server
 * Restart server
 * Command sender
