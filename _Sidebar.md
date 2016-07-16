@@ -22,7 +22,7 @@
 * [Plugin manager](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Plugin-manager)
 
 ### **Informations menu**
-### **Development mode/menu**
+### **[Development mode/menu](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Development-menu)**
  * Memory usage
  * System information
  * Commands mode
