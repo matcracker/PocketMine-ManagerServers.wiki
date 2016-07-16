@@ -23,8 +23,3 @@
 
 ### **Informations menu**
 ### **[Development mode/menu](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Development-menu)**
- * Memory usage
- * System information
- * Commands mode
- * Enabled processes
- * Restart software
