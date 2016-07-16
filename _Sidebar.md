@@ -15,11 +15,11 @@
 * Restart server
 * [Commands sender](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Commands-sender)
 
-### **Options menu**
+### **[Options menu](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Options-menu)**
 * [Language](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Language)
 * [Change/delete servers](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Add,-change,-delete-servers.)
 * [Reset program](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Reset-program)
 * [Plugin manager](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Plugin-manager)
 
-### **Informations menu**
+### **[Informations menu](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Informations-menu)**
 ### **[Development mode/menu](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Development-menu)**
