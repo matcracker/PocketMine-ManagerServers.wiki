@@ -13,7 +13,7 @@
 * [Edit server performance/settings](https://github.com/matcracker/PocketMine-ManagerServers-Java/wiki/Server-editor)
 * [Backup/Restore server](https://github.com/matcracker/PocketMine-ManagerServers-Java/wiki/Backup-and-restore-servers)
 * Restart server
-* Command sender
+* [Commands sender](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Commands-sender)
 
 ### **Options menu**
 * Language
