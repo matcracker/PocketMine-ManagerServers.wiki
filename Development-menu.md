@@ -5,7 +5,7 @@ The actual features of development menu are:
 - [System informations](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Development-menu#system-information)
 - [Commands mode](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Development-menu#commands-mode)
 - [Enabled processes](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Development-menu#enabled-processes)
-- [Restart PM-MS](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Development-menu#restart-PocketMine-ManagerServers)
+- [Restart PM-MS](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Development-menu#restart-pocketmine-managerservers)
 
 ## **Memory usage**
 Show how much memory software use and how much memory your machine have.
