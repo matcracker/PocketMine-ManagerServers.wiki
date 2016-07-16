@@ -19,7 +19,7 @@
 * [Language](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Language)
 * [Change/delete servers](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Add,-change,-delete-servers.)
 * [Reset program](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Reset-program)
-* Plugin manager
+* [Plugin manager](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Plugin-manager)
 
 ### **Informations menu**
 ### **Development mode/menu**
