@@ -16,7 +16,7 @@
 * [Restart server](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Restart-servers)
 * [Commands sender](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Commands-sender)
 
-### **[Options menu](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Options-menu)**
+### **Options menu**
 * [Language](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Language)
 * [Change/delete servers](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Add,-change,-delete-servers.)
 * [Reset program](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Reset-program)
