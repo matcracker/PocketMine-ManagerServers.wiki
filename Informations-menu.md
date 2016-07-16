@@ -1,0 +1,1 @@
+The informations menu contains informations about the software, licence and more things.
