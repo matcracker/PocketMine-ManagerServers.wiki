@@ -16,7 +16,7 @@
 * [Commands sender](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Commands-sender)
 
 ### **Options menu**
-* Language
+* [Language](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Language)
 * Change/delete servers
 * Reset program
 * Plugin manager
