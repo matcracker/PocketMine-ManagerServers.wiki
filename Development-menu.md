@@ -1,11 +1,11 @@
 The development menu is for dev users that want to use another features. For active its, just write **3 times** the word **dev** in the main menu.
 
 The actual features of development menu are:
-- [Memory usage](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Development-menu#Memory-usage)
-- [System informations](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Development-menu#System-information)
-- [Commands mode](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Development-menu#Commands-mode)
-- [Enabled processes](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Development-menu#Enabled-processes)
-- [Restart PM-MS](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Development-menu#Restart-PocketMine-ManagerServers)
+- [Memory usage](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Development-menu#memory-usage)
+- [System informations](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Development-menu#system-information)
+- [Commands mode](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Development-menu#commands-mode)
+- [Enabled processes](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Development-menu#enabled-processes)
+- [Restart PM-MS](https://github.com/matcracker/PocketMine-ManagerServers/wiki/Development-menu#restart-PocketMine-ManagerServers)
 
 ## **Memory usage**
 Show how much memory software use and how much memory your machine have.
