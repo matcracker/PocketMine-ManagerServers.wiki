@@ -1,4 +1,3 @@
-# **Commands server**
 The commands sender is a new feature that allow you to send commands from PM-MS into your servers. This function works only if you have this [plugin](https://github.com/matcracker/PM-ManagerServers-PHP) installed in your server. If you don't have this plugin, the software auto-detect its and it provides, if you want, to download and put in the server.
 
 ### **Plugin's configuration**
