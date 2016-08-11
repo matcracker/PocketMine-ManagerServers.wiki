@@ -15,6 +15,7 @@ For download PM-MS just go in this [page](https://github.com/matcracker/PocketMi
 The software is compiled using [Eclipse IDE](https://www.eclipse.org/downloads/) without using Maven.
 
 **Steps using Eclipse (RECOMMENDED)**
+
 1. Download the source code interested from the repository
 2. Download [this](http://rauschig.org/jarchivelib/downloads/jarchivelib-0.7.0-jar-with-dependencies.jar) archive library.
 3. Create a new project in Eclipse.
